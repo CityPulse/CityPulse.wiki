@@ -1,2 +1,2 @@
 # Community
-[Mailing-lists](https://github.com/CityPulse/CityPulse/wiki/Community)
+[Mailing Lists](https://github.com/CityPulse/CityPulse/wiki/Mailing-Lists)
