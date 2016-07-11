@@ -1,0 +1,1 @@
+A complete list of the project's publications, including journal publications, conference and workshop publications, posters and stakeholder related events can be found in our [website](http://www.ict-citypulse.eu/page/content/publications).
