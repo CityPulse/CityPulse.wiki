@@ -3,6 +3,9 @@
 * [News](https://github.com/CityPulse/CityPulse/wiki/News)
 * [FAQ](https://github.com/CityPulse/CityPulse/wiki/FAQ)
 
+# Resources
+* [Deliverables]
+
 # Community
 * [Mailing Lists](https://github.com/CityPulse/CityPulse/wiki/Mailing-Lists)
 * [Contributors](https://github.com/CityPulse/CityPulse/wiki/Contributors)
