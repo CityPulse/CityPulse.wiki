@@ -4,7 +4,8 @@
 * [FAQ](https://github.com/CityPulse/CityPulse/wiki/FAQ)
 
 # Resources
-* [Deliverables]
+* [Deliverables](https://github.com/CityPulse/CityPulse/wiki/Deliverables)
+* [References]
 
 # Community
 * [Mailing Lists](https://github.com/CityPulse/CityPulse/wiki/Mailing-Lists)
