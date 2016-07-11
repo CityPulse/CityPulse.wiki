@@ -1,6 +1,7 @@
 # Main
 * [Home](https://github.com/CityPulse/CityPulse/wiki/Home)
 * [News](https://github.com/CityPulse/CityPulse/wiki/News)
+* [FAQ](https://github.com/CityPulse/CityPulse/wiki/FAQ)
 
 # Community
 * [Mailing Lists](https://github.com/CityPulse/CityPulse/wiki/Mailing-Lists)
